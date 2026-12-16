@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Knight-Adventure/static/css/main.3cb3fa4a.css",
+    "main.js": "/Knight-Adventure/static/js/main.f7b66606.js",
+    "static/media/MapBeranda.png": "/Knight-Adventure/static/media/MapBeranda.6de4b89d17f6594172eb.png",
+    "static/media/soundawalgame.ogg": "/Knight-Adventure/static/media/soundawalgame.4d2a0b64a6e74a81e0ca.ogg",
+    "static/media/Temple.png": "/Knight-Adventure/static/media/Temple.24ea533c8480a683fa3a.png",
+    "static/media/Pantai.png": "/Knight-Adventure/static/media/Pantai.0a9ecd03a0726821509c.png",
+    "static/media/serang.jpg": "/Knight-Adventure/static/media/serang.299e38657c7261777733.jpg",
+    "static/media/Mountain.png": "/Knight-Adventure/static/media/Mountain.6207a004a9af9f6d92ec.png",
+    "static/media/Slash.wav": "/Knight-Adventure/static/media/Slash.999712375b5bcf49bc0f.wav",
+    "index.html": "/Knight-Adventure/index.html",
+    "main.3cb3fa4a.css.map": "/Knight-Adventure/static/css/main.3cb3fa4a.css.map",
+    "main.f7b66606.js.map": "/Knight-Adventure/static/js/main.f7b66606.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3cb3fa4a.css",
+    "static/js/main.f7b66606.js"
+  ]
+}
